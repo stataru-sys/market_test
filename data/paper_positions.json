@@ -215523,8 +215523,11 @@
     "shock_dir": "down",
     "fade_side": "YES",
     "target_close_ts": 1795891585,
-    "status": "open",
-    "opened_at_run_ts": 1795805432
+    "status": "closed",
+    "opened_at_run_ts": 1795805432,
+    "close_ts": 1796025373,
+    "close_price": 0.615,
+    "gross_pnl": 0.22499999999999998
   },
   {
     "id": "411444663202_1795830686",
@@ -216410,8 +216413,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1795998215,
-    "status": "open",
-    "opened_at_run_ts": 1795912051
+    "status": "closed",
+    "opened_at_run_ts": 1795912051,
+    "close_ts": 1796025372,
+    "close_price": 0.385,
+    "gross_pnl": 0.08050000000000002
   },
   {
     "id": "860495494125_1795911816",
@@ -216427,8 +216433,11 @@
     "shock_dir": "down",
     "fade_side": "YES",
     "target_close_ts": 1795998216,
-    "status": "open",
-    "opened_at_run_ts": 1795912051
+    "status": "closed",
+    "opened_at_run_ts": 1795912051,
+    "close_ts": 1796025128,
+    "close_price": 0.627,
+    "gross_pnl": 0.127
   },
   {
     "id": "265160878067_1795941316",
@@ -216939,5 +216948,22 @@
     "target_close_ts": 1796082854,
     "status": "open",
     "opened_at_run_ts": 1795996720
+  },
+  {
+    "id": "553186593609_1796025252",
+    "token_id": "55318659360979739212891984025366975960155397022508634663867773002026480038803",
+    "market_id": "7294260",
+    "question": "Will the match end in a draw?",
+    "slug": "crint-nzl-ind-2026-11-26-draw",
+    "open_ts": 1796025252,
+    "open_price": 0.88,
+    "six_h_ago_ts": 1796004021,
+    "six_h_ago_price": 0.705,
+    "dp_6h": 0.17500000000000004,
+    "shock_dir": "up",
+    "fade_side": "NO",
+    "target_close_ts": 1796111652,
+    "status": "open",
+    "opened_at_run_ts": 1796025405
   }
 ]
