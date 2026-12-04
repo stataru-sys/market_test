@@ -217278,8 +217278,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796383034,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403088,
+    "close_price": 0.8975,
+    "gross_pnl": -0.19899999999999995
   },
   {
     "id": "415651810956_1796296634",
@@ -217329,8 +217332,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382863,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403019,
+    "close_price": 0.4765,
+    "gross_pnl": -0.13749999999999996
   },
   {
     "id": "620303655666_1796295611",
@@ -217346,8 +217352,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382011,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403089,
+    "close_price": 0.8145,
+    "gross_pnl": -0.2825
   },
   {
     "id": "276494894445_1796296484",
@@ -217363,8 +217372,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382884,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403089,
+    "close_price": 0.355,
+    "gross_pnl": 0.040000000000000036
   },
   {
     "id": "108311627778_1796296483",
@@ -217380,8 +217392,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382883,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796402851,
+    "close_price": 0.467,
+    "gross_pnl": -0.138
   },
   {
     "id": "580001413636_1796296525",
@@ -217499,8 +217514,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382925,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403089,
+    "close_price": 0.215,
+    "gross_pnl": -0.03900000000000001
   },
   {
     "id": "597475842666_1796296658",
@@ -217618,8 +217636,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382926,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403089,
+    "close_price": 0.66,
+    "gross_pnl": -0.0
   },
   {
     "id": "756649234680_1796296694",
@@ -217635,8 +217656,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796383094,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796402950,
+    "close_price": 0.68,
+    "gross_pnl": -0.15500000000000003
   },
   {
     "id": "827726830261_1796296524",
@@ -217669,8 +217693,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382764,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796402950,
+    "close_price": 0.485,
+    "gross_pnl": -0.12
   },
   {
     "id": "113030014929_1796296527",
@@ -217737,8 +217764,11 @@
     "shock_dir": "down",
     "fade_side": "YES",
     "target_close_ts": 1796382926,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796402900,
+    "close_price": 0.6355,
+    "gross_pnl": -0.124
   },
   {
     "id": "532858015908_1796296657",
@@ -217788,8 +217818,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382011,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796403155,
+    "close_price": 0.26,
+    "gross_pnl": -0.036000000000000004
   },
   {
     "id": "102350288731_1796296484",
@@ -217856,8 +217889,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796382010,
-    "status": "open",
-    "opened_at_run_ts": 1796296702
+    "status": "closed",
+    "opened_at_run_ts": 1796296702,
+    "close_ts": 1796402898,
+    "close_price": 0.81,
+    "gross_pnl": 0.04499999999999993
   },
   {
     "id": "265849293579_1796296484",
@@ -217994,5 +218030,124 @@
     "target_close_ts": 1796456545,
     "status": "open",
     "opened_at_run_ts": 1796370411
+  },
+  {
+    "id": "641676017398_1796403154",
+    "token_id": "641676017398026747055717492513315559362597181114302877441391702273616248832",
+    "market_id": "7525002",
+    "question": "International League T20: Sharjah Warriors vs Desert Vipers",
+    "slug": "cricilt20-sha-des-2026-12-04",
+    "open_ts": 1796403154,
+    "open_price": 0.325,
+    "six_h_ago_ts": 1796378444,
+    "six_h_ago_price": 0.53,
+    "dp_6h": -0.20500000000000002,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489554,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "527573159579_1796403155",
+    "token_id": "52757315957910806781775318838719275335568741788699465927851144868901637800195",
+    "market_id": "7491296",
+    "question": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 3.5",
+    "slug": "spl-ahl-fai-2026-12-04-total-3pt5",
+    "open_ts": 1796403155,
+    "open_price": 0.185,
+    "six_h_ago_ts": 1796378446,
+    "six_h_ago_price": 0.485,
+    "dp_6h": -0.3,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489555,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "621812534301_1796403088",
+    "token_id": "621812534301561995499230051280752981656039771810167279368055823145552052224",
+    "market_id": "7570221",
+    "question": "Will Bitcoin dip to $47,000 on December 4?",
+    "slug": "will-bitcoin-dip-to-47k-on-december-4-2026",
+    "open_ts": 1796403088,
+    "open_price": 0.115,
+    "six_h_ago_ts": 1796378443,
+    "six_h_ago_price": 0.345,
+    "dp_6h": -0.22999999999999998,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489488,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "528232103561_1796402951",
+    "token_id": "528232103561357028487358399556857275052867901300896178776774664985449070592",
+    "market_id": "7570219",
+    "question": "Will Bitcoin dip to $49,000 on December 4?",
+    "slug": "will-bitcoin-dip-to-49k-on-december-4-2026",
+    "open_ts": 1796402951,
+    "open_price": 0.385,
+    "six_h_ago_ts": 1796378447,
+    "six_h_ago_price": 0.655,
+    "dp_6h": -0.27,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489351,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "833224840692_1796402898",
+    "token_id": "833224840692788133941854262835776661058221228425184517162341538451949617152",
+    "market_id": "7560713",
+    "question": "Counter-Strike: TYLOO vs Not A Squad Esports (BO3) - ESL Challenger League Asia Cup #4 Playoffs",
+    "slug": "cs2-tyloo-nas-2026-12-04",
+    "open_ts": 1796402898,
+    "open_price": 0.505,
+    "six_h_ago_ts": 1796378444,
+    "six_h_ago_price": 0.89,
+    "dp_6h": -0.385,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489298,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "654317115521_1796402951",
+    "token_id": "654317115521437624585561962601217603262185554040852016660537325894867353600",
+    "market_id": "7570218",
+    "question": "Will Bitcoin dip to $50,000 on December 4?",
+    "slug": "will-bitcoin-dip-to-50k-on-december-4-2026",
+    "open_ts": 1796402951,
+    "open_price": 0.68,
+    "six_h_ago_ts": 1796378447,
+    "six_h_ago_price": 0.855,
+    "dp_6h": -0.17499999999999993,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489351,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
+  },
+  {
+    "id": "518681441393_1796402951",
+    "token_id": "518681441393900876055989015800704682159093292036083159899392184626744131584",
+    "market_id": "7570215",
+    "question": "Will Bitcoin reach $53,000 on December 4?",
+    "slug": "will-bitcoin-reach-53k-on-december-4-2026",
+    "open_ts": 1796402951,
+    "open_price": 0.245,
+    "six_h_ago_ts": 1796378447,
+    "six_h_ago_price": 0.485,
+    "dp_6h": -0.24,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796489351,
+    "status": "open",
+    "opened_at_run_ts": 1796403182
   }
 ]
