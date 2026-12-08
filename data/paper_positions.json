@@ -217983,8 +217983,11 @@
     "shock_dir": "down",
     "fade_side": "YES",
     "target_close_ts": 1796456545,
-    "status": "open",
-    "opened_at_run_ts": 1796370411
+    "status": "closed",
+    "opened_at_run_ts": 1796370411,
+    "close_ts": 1796703248,
+    "close_price": 0.48,
+    "gross_pnl": -0.07500000000000007
   },
   {
     "id": "460125861169_1796367636",
@@ -219634,8 +219637,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796679851,
-    "status": "open",
-    "opened_at_run_ts": 1796593575
+    "status": "closed",
+    "opened_at_run_ts": 1796593575,
+    "close_ts": 1796703133,
+    "close_price": 0.865,
+    "gross_pnl": 0.020000000000000018
   },
   {
     "id": "892257208043_1796593572",
@@ -220299,5 +220305,73 @@
     "target_close_ts": 1796741898,
     "status": "open",
     "opened_at_run_ts": 1796655692
+  },
+  {
+    "id": "491960376638_1796703072",
+    "token_id": "491960376638598929993553947070885061437228233687870806203941174941203824640",
+    "market_id": "7605505",
+    "question": "Nonthaburi 3: Hiroki Moriya vs Florent Bax",
+    "slug": "atp-moriya-bax-2026-12-07",
+    "open_ts": 1796703072,
+    "open_price": 0.315,
+    "six_h_ago_ts": 1796680811,
+    "six_h_ago_price": 0.555,
+    "dp_6h": -0.24000000000000005,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796789472,
+    "status": "open",
+    "opened_at_run_ts": 1796703284
+  },
+  {
+    "id": "101525160787_1796703246",
+    "token_id": "1015251607879722322164631199127549450794547036845047555914806806245223179264",
+    "market_id": "7667857",
+    "question": "Exact Score: Any Other Score?",
+    "slug": "col-asm-lin-2026-12-17-exact-score-any-other",
+    "open_ts": 1796703246,
+    "open_price": 0.26,
+    "six_h_ago_ts": 1796680810,
+    "six_h_ago_price": 0.495,
+    "dp_6h": -0.235,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796789646,
+    "status": "open",
+    "opened_at_run_ts": 1796703284
+  },
+  {
+    "id": "606385975434_1796703248",
+    "token_id": "606385975434781435143085383652976379335557575629750975893982059093068611584",
+    "market_id": "7650933",
+    "question": "Counter-Strike: Without a Roof vs Marsborne (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+    "slug": "cs2-withou-mars-2026-12-07",
+    "open_ts": 1796703248,
+    "open_price": 0.675,
+    "six_h_ago_ts": 1796680812,
+    "six_h_ago_price": 0.425,
+    "dp_6h": 0.25000000000000006,
+    "shock_dir": "up",
+    "fade_side": "NO",
+    "target_close_ts": 1796789648,
+    "status": "open",
+    "opened_at_run_ts": 1796703284
+  },
+  {
+    "id": "650613237004_1796703247",
+    "token_id": "65061323700451834164434651287966615220220631025819417895183741826763064503998",
+    "market_id": "6935174",
+    "question": "Capitals vs. Canucks: O/U 5.5",
+    "slug": "nhl-wsh-van-2026-12-07-total-5pt5",
+    "open_ts": 1796703247,
+    "open_price": 0.235,
+    "six_h_ago_ts": 1796680811,
+    "six_h_ago_price": 0.645,
+    "dp_6h": -0.41000000000000003,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796789647,
+    "status": "open",
+    "opened_at_run_ts": 1796703284
   }
 ]
