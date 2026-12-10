@@ -220493,8 +220493,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796833752,
-    "status": "open",
-    "opened_at_run_ts": 1796747555
+    "status": "closed",
+    "opened_at_run_ts": 1796747555,
+    "close_ts": 1796885111,
+    "close_price": 0.117,
+    "gross_pnl": 0.1975
   },
   {
     "id": "587169969872_1796783295",
@@ -220561,8 +220564,11 @@
     "shock_dir": "down",
     "fade_side": "YES",
     "target_close_ts": 1796869511,
-    "status": "open",
-    "opened_at_run_ts": 1796783333
+    "status": "closed",
+    "opened_at_run_ts": 1796783333,
+    "close_ts": 1796884871,
+    "close_price": 0.457,
+    "gross_pnl": 0.3305
   },
   {
     "id": "666677365075_1796783228",
@@ -220578,8 +220584,11 @@
     "shock_dir": "up",
     "fade_side": "NO",
     "target_close_ts": 1796869628,
-    "status": "open",
-    "opened_at_run_ts": 1796783333
+    "status": "closed",
+    "opened_at_run_ts": 1796783333,
+    "close_ts": 1796884871,
+    "close_price": 0.306,
+    "gross_pnl": 0.39699999999999996
   },
   {
     "id": "794185296360_1796783049",
@@ -220971,5 +220980,39 @@
     "target_close_ts": 1796919793,
     "status": "open",
     "opened_at_run_ts": 1796833437
+  },
+  {
+    "id": "784701804322_1796885112",
+    "token_id": "784701804322673892109770941061424057764647296880469598073070886037651193856",
+    "market_id": "7676315",
+    "question": "Nonthaburi 3: Naoya Honda vs Jie Cui",
+    "slug": "atp-honda-cui-2026-12-09",
+    "open_ts": 1796885112,
+    "open_price": 0.615,
+    "six_h_ago_ts": 1796864411,
+    "six_h_ago_price": 0.355,
+    "dp_6h": 0.26,
+    "shock_dir": "up",
+    "fade_side": "NO",
+    "target_close_ts": 1796971512,
+    "status": "open",
+    "opened_at_run_ts": 1796885127
+  },
+  {
+    "id": "584223400605_1796884871",
+    "token_id": "584223400605165132329267513861736231728302570002586088138881168789328625664",
+    "market_id": "7681694",
+    "question": "Bitcoin Up or Down on December 10?",
+    "slug": "btc-updown-1d-1796835600",
+    "open_ts": 1796884871,
+    "open_price": 0.125,
+    "six_h_ago_ts": 1796864411,
+    "six_h_ago_price": 0.285,
+    "dp_6h": -0.15999999999999998,
+    "shock_dir": "down",
+    "fade_side": "YES",
+    "target_close_ts": 1796971271,
+    "status": "open",
+    "opened_at_run_ts": 1796885127
   }
 ]
